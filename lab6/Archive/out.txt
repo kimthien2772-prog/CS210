@@ -1,0 +1,11 @@
+Year: 196011, Average Rainfall in Inches: 12.02, Percentage Increase Over Mean: 74.75284539337044
+Year: 196411, Average Rainfall in Inches: 10.7, Percentage Increase Over Mean: 55.56201711389881
+Year: 197311, Average Rainfall in Inches: 20.48, Percentage Increase Over Mean: 197.7486084572568
+Year: 198311, Average Rainfall in Inches: 13.13, Percentage Increase Over Mean: 90.89058735565342
+Year: 198411, Average Rainfall in Inches: 18.67, Percentage Increase Over Mean: 171.43391210434498
+Year: 198611, Average Rainfall in Inches: 11.05, Percentage Increase Over Mean: 60.65049430921328
+Year: 198811, Average Rainfall in Inches: 14.27, Percentage Increase Over Mean: 107.46448450610617
+Year: 199111, Average Rainfall in Inches: 10.47, Percentage Increase Over Mean: 52.21816067126361
+Year: 199611, Average Rainfall in Inches: 12.06, Percentage Increase Over Mean: 75.33438564426353
+Year: 199811, Average Rainfall in Inches: 11.35, Percentage Increase Over Mean: 65.01204619091135
+Year: 200611, Average Rainfall in Inches: 14.28, Percentage Increase Over Mean: 107.60986956882942
